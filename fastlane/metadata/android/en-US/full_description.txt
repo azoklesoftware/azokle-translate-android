@@ -1,0 +1,13 @@
+Azokle Translate is a privacy-first, open-source translator application designed to provide seamless language translation across 150+ languages using 9 different backend engines, including LibreTranslate, Lingva, DeepL, and more. 
+
+Built by Azokle Software, it features a modern Material Design 3 (MD3) interface, dynamic themes, image translation (OCR), and an offline translation history—all without tracking your personal data or displaying ads. 
+
+Key Features:
+- Support for over 150 languages across 9 translation engines.
+- Modern, intuitive Material Design 3 interface with Dark/Light modes.
+- Translation from images using on-device optical character recognition (OCR).
+- Local, private translation history.
+- Share and translate text directly from other Android apps.
+- Completely open-source and free of telemetry, trackers, or ads.
+
+Azokle Translate puts your privacy first while keeping the world connected.
